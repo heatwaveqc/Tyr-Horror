@@ -1,10 +1,10 @@
 # Tyr-Horror — agent bootstrap
 
 Shared repository: heatwaveqc/Tyr-Development-Standards
-Revision: 17891222a30199563d36df419303820efb8fbe5a
+Governance ref: main (resolve full SHA at session startup)
 Profile: minecraft
 
-Before mutations retrieve [shared AGENTS.md](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/17891222a30199563d36df419303820efb8fbe5a/AGENTS.md), applicable routes (including profiles/minecraft.md), and local instructions at the pinned revision via connector or exact local snapshot. Read once per session and again when scope or revision changes. If unavailable, report blocker and limit affected work to nonmutating investigation. Upgrade the pin only through a reviewed consumer PR. No automatic inheritance or authorization from other repositories.
+Resolve current [shared main](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/AGENTS.md) SHA at startup; retrieve shared core, applicable routes and Minecraft profile at that exact SHA. Recheck before mutations/build decisions, material scope changes and handoff; reload at a safe transaction boundary. If unavailable stop affected mutations. Follow [adoption and downstream review](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/workflows/adoption.md) and [integration-manager role](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/roles/integration-manager.md). Before build selection/dispatch, flag open standards-review issues, applicable tooling upgrades, compatibility gaps, owner and next action. Executable CI/build tooling and software artifact pins remain immutable; preserve stricter local authority and QA gates.
 
 ## Local contract
 
